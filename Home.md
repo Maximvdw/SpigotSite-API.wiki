@@ -40,6 +40,12 @@ This API with the maven repository provided below gives all functions needed to 
 </dependency>
 ```
 
+### Documentation and Builds
+SpigotSite Plugin       - http://ci.mvdw-software.be/job/SpigotSite/
+SpigotSite API          - http://ci.mvdw-software.be/job/SpigotSite-API/
+SpigotSite API Javadocs - http://ci.mvdw-software.be/job/SpigotSite-API/javadocs/
+
+
 ### Plugin implementation
 First thing you should consider is either or not you want your plugin to rely on the plugin or add it as an additional feature.
 
