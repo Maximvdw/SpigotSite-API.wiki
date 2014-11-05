@@ -32,6 +32,6 @@ For example if you get a user from a resource it will only contain his username 
 
 ```java
 User user = userManager.getUserById(1);
-``
+```
 
 The code above will give you the user with user id ```1``` (md_5)
