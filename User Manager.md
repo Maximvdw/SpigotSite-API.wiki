@@ -25,6 +25,12 @@ is done live you should always use this on a separated thread or task.
 A user only needs to be authenticated once during the existence of that user instance. You can dig deeper into the SpigotSite plugin to store the cookies.
 
 
+
+### Logging off
+Logging off is crucial if you want to dispose of the current session and change the online status on the site.The user will remain online on the Spigot site for as long as the spigot API is using the user instance.
+
+
+
 ### Getting a user
 There will be situations you have to get a user by its identifier. To make the API as fast as possible won't automatically get all user data when the user is referred on another page.
 
