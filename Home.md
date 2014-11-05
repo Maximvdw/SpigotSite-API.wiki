@@ -41,9 +41,9 @@ This API with the maven repository provided below gives all functions needed to 
 ```
 
 ### Documentation and Builds
-SpigotSite Plugin       - http://ci.mvdw-software.be/job/SpigotSite/
-SpigotSite API          - http://ci.mvdw-software.be/job/SpigotSite-API/
-SpigotSite API Javadocs - http://ci.mvdw-software.be/job/SpigotSite-API/javadocs/
+SpigotSite Plugin       - http://ci.mvdw-software.be/job/SpigotSite/  
+SpigotSite API          - http://ci.mvdw-software.be/job/SpigotSite-API/  
+SpigotSite API Javadocs - http://ci.mvdw-software.be/job/SpigotSite-API/javadocs/  
 
 
 ### Plugin implementation
