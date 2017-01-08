@@ -12,6 +12,7 @@ Despite being mostly aimed for the resource section of Spigot the API will provi
 * Check for resource updates
 * Auto download new resource updates
 * Verify premium resources
+* Buyer notifications
 * Get resource changelogs
 * Get user information (badges, post count ,...)
 
@@ -36,7 +37,7 @@ This API with the maven repository provided below gives all functions needed to 
 <dependency>
     <groupId>be.maximvdw</groupId>
     <artifactId>spigotsite-api</artifactId>
-    <version>0.0.3-SNAPSHOT</version>
+    <version>0.13.0-SNAPSHOT</version>
 </dependency>
 ```
 
