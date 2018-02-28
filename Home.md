@@ -40,6 +40,14 @@ This API with the maven repository provided below gives all functions needed to 
     <version>0.3.0-SNAPSHOT</version>
 </dependency>
 ```
+You will also need to implementation in order to use the API:
+```xml
+<dependency>
+    <groupId>be.maximvdw</groupId>
+    <artifactId>spigotsite</artifactId>
+    <version>0.3.0-SNAPSHOT</version>
+</dependency>
+```
 
 ### Documentation and Builds
 SpigotSite Plugin       - http://ci.mvdw-software.be/job/SpigotSite/  
