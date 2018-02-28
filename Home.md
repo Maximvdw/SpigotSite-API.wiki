@@ -37,7 +37,7 @@ This API with the maven repository provided below gives all functions needed to 
 <dependency>
     <groupId>be.maximvdw</groupId>
     <artifactId>spigotsite-api</artifactId>
-    <version>0.13.0-SNAPSHOT</version>
+    <version>0.3.0-SNAPSHOT</version>
 </dependency>
 ```
 
